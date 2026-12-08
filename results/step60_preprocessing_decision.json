@@ -1,0 +1,23 @@
+{
+  "step": 60,
+  "selected_preprocessing_for_mediapipe_pilot": "Original",
+  "decision_status": "PILOT_DEFAULT_NOT_FINAL_TEST_VALIDATION",
+  "rationale": [
+    "Original, CLAHE and AdaptiveGamma detect the same two preliminary yawn intervals",
+    "No candidate overlaps the two selected non-yawn control intervals",
+    "Face detection is effectively unchanged on these three videos",
+    "Original has slightly larger mean yawn intersection than enhanced variants",
+    "Original avoids extra enhancement and runs the simplest pipeline"
+  ],
+  "limitations": [
+    "Annotations are preliminary; this is NOT official Accuracy/F1",
+    "Only three videos and four annotated intervals are represented here",
+    "An unmatched candidate is NOT necessarily a false positive",
+    "Temporal IoU and onset offsets need human review",
+    "No verified positive prolonged-eye-closure examples in this audit",
+    "No standalone eye/yawn classifier has been trained yet"
+  ],
+  "phone_branch_preprocessing": "AdaptiveGamma E4 remains separate and unchanged",
+  "no_retraining": true,
+  "no_threshold_tuning": true
+}

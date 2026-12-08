@@ -1,0 +1,30 @@
+{
+  "step": 63,
+  "status": "FROZEN_HOLDOUT_TEST",
+  "best_validation_epoch": 2,
+  "fixed_threshold": 0.5,
+  "label_mapping": {
+    "0": "open",
+    "1": "closed"
+  },
+  "test_images": 12847,
+  "test_subjects": 5,
+  "subject_overlap": 0,
+  "test_metrics": {
+    "accuracy": 0.8985755429283101,
+    "balanced_accuracy": 0.8982952810295936,
+    "precision_closed": 0.8724600086467791,
+    "recall_closed": 0.9354140914709518,
+    "specificity_open": 0.8611764705882353,
+    "f1_closed": 0.9028409514577586,
+    "roc_auc": 0.9697354637776,
+    "pr_auc": 0.9684302004689371,
+    "TN": 5490,
+    "FP": 885,
+    "FN": 418,
+    "TP": 6054
+  },
+  "trained_on_test": false,
+  "threshold_tuned_on_test": false,
+  "limitation": "MRL eye-crop accuracy does not establish YawDD video accuracy."
+}

@@ -1,0 +1,4 @@
+method,scope,n,accuracy,precision,recall,f1,TN,FP,FN,TP
+Phone E4,12-image demo; split unverified,12,0.8333333333333334,0.875,0.875,0.875,3,1,1,7
+CNN,13 selected YawDD frames; non-independent visual labels,13,1.0,1.0,1.0,1.0,9,0,0,4
+EAR,13 selected YawDD frames; non-independent visual labels,13,0.7692307692307693,0.5714285714285714,1.0,0.7272727272727273,6,3,0,4

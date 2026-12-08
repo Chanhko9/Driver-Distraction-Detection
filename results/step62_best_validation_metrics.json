@@ -1,0 +1,24 @@
+{
+  "best_epoch": 2,
+  "threshold": 0.5,
+  "label_mapping": {
+    "0": "open",
+    "1": "closed"
+  },
+  "validation_metrics": {
+    "val_loss": 0.0842882086906363,
+    "accuracy": 0.9694393382352942,
+    "balanced_accuracy": 0.968861111695247,
+    "precision_closed": 0.9834371925221385,
+    "recall_closed": 0.9526608419380461,
+    "specificity_open": 0.9850613814524478,
+    "f1_closed": 0.9678044057129025,
+    "roc_auc": 0.9963362033265827,
+    "pr_auc": 0.996295152412503,
+    "tn": 6660,
+    "fp": 101,
+    "fn": 298,
+    "tp": 5997
+  },
+  "test_evaluated": false
+}

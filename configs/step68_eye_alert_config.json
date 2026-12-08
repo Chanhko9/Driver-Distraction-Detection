@@ -1,0 +1,21 @@
+{
+  "status": "PILOT_ONLY_NOT_DEPLOYMENT_VALIDATED",
+  "eye_model": "mobilenetv3_mrl_eye_best.pth",
+  "positive_class": "closed",
+  "cnn_both_eyes_threshold": 0.5,
+  "ear_reference_threshold": 0.2,
+  "ear_role": "diagnostic_only",
+  "min_observed_closure_seconds": 0.8,
+  "max_gap_multiplier": 1.5,
+  "missing_data_policy": "UNKNOWN_AND_RESET",
+  "sample_period_s": 0.09999899999999995,
+  "samples": 914,
+  "valid_samples": 914,
+  "cnn_closed_samples": 36,
+  "ear_closed_samples": 68,
+  "alert_samples": 0,
+  "alert_events": 0,
+  "synthetic_tests_passed": 6,
+  "real_positive_long_closure_validated": false,
+  "training_performed": false
+}

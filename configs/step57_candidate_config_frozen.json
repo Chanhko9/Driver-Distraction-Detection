@@ -1,0 +1,14 @@
+{
+  "schema": "eye_yawn_candidate_config_v1",
+  "source_notebook": "07_MediaPipe_Eye_Yawn_Detection.ipynb",
+  "source_thresholds": "Step52 (unchanged in Steps54-56)",
+  "media_pipe_stage": "FaceLandmarker -> EAR/mouth -> temporal rules",
+  "mouth_threshold": 0.32,
+  "mouth_min_seconds": 1.2,
+  "mouth_gap_seconds": 0.35,
+  "ear_threshold": 0.2,
+  "long_eye_closure_seconds": 0.8,
+  "ear_smoothing_frames": 3,
+  "mouth_smoothing_frames": 7,
+  "note": "These rules produce candidate events. Ground truth remains preliminary. Accuracy and F1 are not yet validated."
+}

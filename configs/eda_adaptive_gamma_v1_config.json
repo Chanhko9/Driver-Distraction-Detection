@@ -1,0 +1,17 @@
+{
+    "method": "Adaptive Gamma Correction",
+    "version": "v1",
+    "color_space": "LAB",
+    "channel": "L",
+    "threshold_source": "train_only",
+    "train_samples": 15899,
+    "brightness_q1": 88.54324381510418,
+    "dark_q3": 40.421875,
+    "bright_q3": 18.338541666666664,
+    "dark_upper": 59.311767578125,
+    "dark_pixel_threshold": 40,
+    "bright_pixel_threshold": 215,
+    "gamma_strong": 0.7,
+    "gamma_mild": 0.85,
+    "gamma_identity": 1.0
+}

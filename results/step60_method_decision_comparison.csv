@@ -1,0 +1,4 @@
+method,frames,weighted_face_detection_rate,yawn_intervals,yawn_any_overlap,yawn_iou_ge_010,mean_yawn_iou,mean_yawn_intersection_s,negative_intervals,negative_with_overlap,mouth_events,unmatched_events_unverified
+Original,3970,0.9899244332493703,2,2,1,0.07869999999999999,0.6925,2,0,3,1
+CLAHE,3970,0.9899244332493703,2,2,1,0.07675,0.6759999999999999,2,0,3,1
+AdaptiveGamma,3970,0.990176322418136,2,2,1,0.07675,0.6759999999999999,2,0,3,1

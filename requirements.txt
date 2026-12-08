@@ -1,11 +1,8 @@
-
-torch
-torchvision
-opencv-python
-mediapipe
-numpy
-pandas
-matplotlib
-scikit-learn
-Pillow
-tqdm
+# Python 3.11 recommended; install compatible CPU/CUDA torch + torchvision pair.
+# Tested synthetic smoke test in the environment documented in TEST_STEP78.md.
+torch>=2.6,<3
+torchvision>=0.21,<1
+numpy>=1.26,<3
+pandas>=2.2,<3
+opencv-python>=4.8,<5
+Pillow>=10,<13
